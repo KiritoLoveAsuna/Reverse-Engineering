@@ -1,9 +1,14 @@
 # GDB
 ```
-set architecture aarch64
+set architecture aarch.64
 set architecture i386:x86-64
 ```
-
+### Plugin
+GEF
+```
+wget -O ~/.gdbinit-gef.py -q https://gef.blah.cat/py
+$ echo source ~/.gdbinit-gef.py >> ~/.gdbinit
+```
 # GDB-Multiarch
 Preparation
 ```
