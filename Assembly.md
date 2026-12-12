@@ -1,5 +1,20 @@
 # Assemble
+nasm -f elf64 helloWorld.s  
+ld -o helloWorld helloWorld.o  
 # Disassemble
+```
+Display .text instructions using intel syntax:
+objdump -M intel -d helloWorld
+
+Display .text and .data instructions using intel syntax:
+objdump -M intel -D helloWorld
+
+Display .text section ascii content:
+objdump -M intel helloWorld -sj .text
+
+Display both instructions and ascii content of .data:
+objdump -M intel -d helloWorld -sj .data
+```
 ### Datatypes
 | Component | Length | Example |
 |-----------|--------|---------|
