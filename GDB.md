@@ -7,7 +7,7 @@ set architecture i386:x86-64
 GEF
 ```
 wget -O ~/.gdbinit-gef.py -q https://gef.blah.cat/py
-$ echo source ~/.gdbinit-gef.py >> ~/.gdbinit
+echo source ~/.gdbinit-gef.py >> ~/.gdbinit
 ```
 # GDB-Multiarch
 Preparation
