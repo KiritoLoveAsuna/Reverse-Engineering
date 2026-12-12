@@ -1,3 +1,5 @@
+# Assemble
+# Disassemble
 ### Datatypes
 | Component | Length | Example |
 |-----------|--------|---------|
