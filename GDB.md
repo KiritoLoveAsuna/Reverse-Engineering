@@ -21,12 +21,6 @@ set pagination off             # Disables GDB’s “press Enter to continue” 
 ```
 readelf -h ./nightfall_loader | grep 'Entry point'
 ```
-### breakpoints
-```
-info breakpoints
-d 1
-break *0x000000
-```
 ### instructions
 ```
 si              # step one instruction
@@ -42,4 +36,8 @@ set disassemble-next-line on   # Tells GDB to automatically show the next instru
 display/i $pc                  # Automatically prints the instruction at the current program counter every time the program stops.
 set pagination off             # Disables GDB’s “press Enter to continue” paging.
 set disassembly-flavor intel(att)   # display assembly in Intel syntax instead of the default AT&T syntax
+b address/function_name   # set breakpoints
+- b *_start+10, b *0x40100a
+r               # run the program
+c               # continue to next breakpoint
 ```
